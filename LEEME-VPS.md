@@ -14,7 +14,7 @@ lab123 fija, se pone con la variable de entorno `SERVER_C_CLAVE`.
   de ~$1 que el banco quita en unos días; **no es un cobro**, y no te
   cobran nada mientras solo uses recursos Always Free.
 - Si no tienes tarjeta, no se puede crear la cuenta de Oracle: en ese
-  caso dime y vemos el plan B (ngrok, sin tarjeta).
+  caso dime y vemos el plan B (bore, sin tarjeta ni cuenta).
 
 ## 1. Crear la cuenta (lo haces tú en tu navegador)
 
