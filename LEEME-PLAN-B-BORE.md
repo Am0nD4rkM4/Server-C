@@ -1,5 +1,11 @@
 # Server-C — Plan B sin tarjeta: túnel TCP con bore (bore.pub)
 
+> **Actualización 2026-12-13:** `bore.pub` estaba caído o inalcanzable
+> ese día: no resolvía en DNS y su IP directa no respondió en el puerto
+> 7835. La ruta que funcionó fue Pinggy; ver
+> `LEEME-PLAN-C-PINGGY.md`. Esta guía queda como referencia por si
+> bore.pub vuelve.
+
 Si no tienes tarjeta para Oracle, el VPS queda bloqueado: Oracle exige
 tarjeta de crédito o débito para verificar la identidad, y no acepta
 tarjetas con PIN, virtuales, de un solo uso ni prepagadas. Esto está en
